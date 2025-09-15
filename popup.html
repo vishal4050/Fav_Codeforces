@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CF Favorites</title>
+  <style>
+    body { width: 350px; font-family: sans-serif; padding: 10px; text-align: center; }
+    input { width: 90%; padding: 8px; margin-bottom: 10px; }
+    button { padding: 10px 15px; cursor: pointer; border: none; background-color: #03a89e; color: white; }
+    #logoutButton { background-color: #e74c3c; }
+    #auth-view, #problems-view { display: none; } /* Hide by default */
+    #notification { margin-top: 10px; font-weight: bold; }
+    ul { list-style: none; padding-left: 0; }
+    li { padding: 5px; border-bottom: 1px solid #eee; text-align: left;}
+    a { text-decoration: none; color: #03a89e; }
+  </style>
+</head>
+<body>
+  <h3>Codeforces Favorites</h3>
+
+  <div id="auth-view">
+    <h4>Login or Register</h4>
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="password" id="password" placeholder="Password" required>
+    <button id="loginButton">Login</button>
+    <button id="registerButton">Register</button>
+  </div>
+
+  <div id="problems-view">
+    <h4>My Saved Problems</h4>
+    <ul id="favoritesList"></ul>
+    <button id="logoutButton">Logout</button>
+  </div>
+  
+  <div id="notification"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

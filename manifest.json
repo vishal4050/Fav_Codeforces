@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Codeforces Favorites (Cloud)",
+  "version": "2.0",
+  "description": "Save your favorite Codeforces problems to the cloud.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "http://localhost:3000/*",
+    "https://your-deployed-api-url.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://codeforces.com/problemset/problem/*",
+        "https://codeforces.com/contest/*/problem/*"
+      ],
+      "js": ["content.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
